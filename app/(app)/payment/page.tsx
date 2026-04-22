@@ -105,24 +105,24 @@ function PaymentContent() {
               <motion.button
                 whileTap={{ scale: 0.9 }}
                 onClick={() => router.back()}
-                className="absolute top-14 left-4 w-9 h-9 flex items-center justify-center rounded-xl bg-white/20 text-white"
+                className="absolute top-14 left-4 w-9 h-9 flex items-center justify-center rounded-xl bg-white/20 text-[#2D2D2D]"
               >
                 <ArrowLeft size={18} />
               </motion.button>
 
-              <h2 className="text-white font-bold text-lg">Complete Payment</h2>
+              <h2 className="text-[#2D2D2D] font-bold text-lg">Complete Payment</h2>
 
               <motion.p
                 initial={{ scale: 0.8 }}
                 animate={{ scale: 1 }}
-                className="text-white font-black mt-2"
+                className="text-[#2D2D2D] font-black mt-2"
                 style={{ fontSize: '36px' }}
               >
                 ₹{amount}
               </motion.p>
 
               {orderNumber && (
-                <p className="text-white/80 text-sm mt-1 font-mono">{orderNumber}</p>
+                <p className="text-[#2D2D2D]/80 text-sm mt-1 font-mono">{orderNumber}</p>
               )}
             </div>
 

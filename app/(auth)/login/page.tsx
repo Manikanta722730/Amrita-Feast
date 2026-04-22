@@ -73,7 +73,7 @@ export default function LoginPage() {
 
   return (
     <div className="min-h-screen relative overflow-hidden" style={{
-      background: 'radial-gradient(ellipse at top, #FF6B35 0%, #C0410F 40%, #1A1A2E 100%)'
+      background: 'radial-gradient(ellipse at top, #F7F4EF 0%, #EDE7DF 40%, #DAD3C8 100%)'
     }}>
       {/* Logo */}
       <div className="absolute top-0 left-0 right-0 z-10 flex flex-col items-center pt-16 pb-4">
@@ -87,8 +87,8 @@ export default function LoginPage() {
             <span className="text-2xl">🍽️</span>
           </div>
           <div>
-            <h1 className="text-white font-bold text-2xl leading-none">Amrita Feast</h1>
-            <p className="text-white/60 text-xs mt-0.5">Skip the queue · Order from class</p>
+            <h1 className="text-[#2D2D2D] font-bold text-2xl leading-none">Amrita Feast</h1>
+            <p className="text-[#2D2D2D]/60 text-xs mt-0.5">Skip the queue · Order from class</p>
           </div>
         </motion.div>
       </div>
@@ -99,7 +99,7 @@ export default function LoginPage() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5 }}
-          className="flex items-center justify-center gap-2 text-white/70 text-sm"
+          className="flex items-center justify-center gap-2 text-[#2D2D2D]/70 text-sm"
         >
           <ScanLine size={16} />
           Scan your Amrita ID card to login
